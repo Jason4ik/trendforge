@@ -1,0 +1,12 @@
+{
+  "name": "trendforge",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": ["apps/desktop"],
+  "scripts": {
+    "dev": "npm --workspace @trendforge/desktop run dev",
+    "build": "npm --workspace @trendforge/desktop run build",
+    "tauri": "npm --workspace @trendforge/desktop run tauri"
+  }
+}
+
